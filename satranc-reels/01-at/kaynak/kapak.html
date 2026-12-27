@@ -57,8 +57,8 @@ const orb=(tx,ty,tz,D,el,az,f,dy)=>{el*=Math.PI/180;az*=Math.PI/180;look([tx+D*M
 const arrow=(p,d)=>{const m=new T.Mesh(new T.ConeGeometry(.075,.2,24),new T.MeshBasicMaterial({color:0xffd45e,toneMapped:false}));m.position.copy(p);m.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.clone().normalize());root.add(m)};
 if(n===1){home(['Ke1','Qd1']);ring('g1',0xffd45e,.33);spot('g1',60);orb(-1.45,.55,-1.9,8.5,17,-14,31,95);
  title(['ÖNÜ KAPALI.',104],['NASIL ÇIKACAK?',98,1]);say('PİYON','Yolunu kapattık. Buradan çıkamazsın.')}
-if(n===8){document.querySelector('.vig').style.background='linear-gradient(#000 0,#0006 14%,#0000 26%,#0000 70%,#000b 84%,#000 100%),radial-gradient(ellipse at 50% 55%,#0000 45%,#0009 100%)';t.style.top='372px';
- home(['Ke1','Qd1']);ring('g1',0xffd45e,.33);spot('g1',60);orb(-1.45,.55,-1.9,7.7,17,-14,31,-150);title(['ÖNÜ KAPALI.',118],['NASIL ÇIKACAK?',106,1])}
+if(n===8){document.querySelector('.vig').style.background='linear-gradient(#000 0,#0006 14%,#0000 28%,#0000 70%,#000b 85%,#000 100%),radial-gradient(ellipse at 50% 58%,#0000 45%,#0009 100%)';t.style.top='330px';title(['TAŞLARIN HAREKETİ',84],['AT',230,1]);t.children[1].style.lineHeight='1';
+ put('N','d4',{ry:0.9});['d4','d5','d6','e6'].forEach(x=>flat(x,tSq));flat('d4',tGl,2.2,.8);flat('e6',tGl,2.2,.9);seg(sq('d4'),sq('d6'));seg(sq('d6'),sq('e6'));spot('d4',60);spot('e6',40);orb(-.05,.35,.3,7.7,30,212,31,-235);cam.setViewOffset(1080,1920,-55,-235,1080,1920);cam.updateProjectionMatrix();cam.updateMatrixWorld()}
 if(n===2){home(['Ng1']);const A=sq('g1'),B=sq('f3'),H=1.0,P=[];for(let i=0;i<=20;i++){const k=i/20,p=A.clone().lerp(B,k);p.y=Y+.05+Math.sin(Math.PI*k)*H;P.push(p)}tube(P.slice(0,12),.02,.9);
  put('N',mid('g1','f3',.56),{y:H});flat('g1',tGl,1.8,.6);flat('f3',tSq);flat('f3',tGl,1.8,.7);spot('f3',50);orb(-1.35,1.0,-1.5,9.9,19,-42,31,85);
  title(['DUVAR ONA',104],['ENGEL DEĞİL.',104,1]);say('AT','Dolaşmam. Üstünden geçerim.')}
