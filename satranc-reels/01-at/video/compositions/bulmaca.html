@@ -1,0 +1,21 @@
+<template>
+<style>
+#root{position:absolute;inset:0;font-family:Montserrat;color:#fff}
+.ttl{position:absolute;left:64px;right:64px;top:196px;text-align:center;font-weight:800;line-height:1.06;letter-spacing:-.01em}
+.ln{text-shadow:0 1px 0 #bbb,0 2px 0 #aaa,0 3px 0 #999,0 4px 0 #888,0 5px 0 #777,0 12px 22px rgba(0,0,0,.8)}
+.ln.g,.ln .g{color:#D4AF37;text-shadow:0 1px 0 #a88620,0 2px 0 #97781c,0 3px 0 #866a18,0 4px 0 #755c14,0 5px 0 #644e10,0 12px 22px rgba(0,0,0,.8)}
+.sb{position:absolute;left:60px;right:60px;bottom:590px;text-align:center}
+.sb b{display:inline-block;font-weight:800;font-size:30px;line-height:1.2;letter-spacing:.08em;padding:7px 20px 6px;border-radius:7px;margin-bottom:14px}
+.sb b.at{background:#D4AF37;color:#120d00}.sb b.p{background:#f3efe4;color:#151515}
+.sb p{margin:0;font-weight:600;font-size:46px;line-height:1.24;text-shadow:0 0 18px #000,0 0 8px #000,0 3px 6px #000}.sb p.q{font-weight:800}.sb .g{color:#D4AF37}
+</style>
+<div id="root" data-composition-id="bulmaca" data-width="1080" data-height="1920"><div class="ttl" id="bulmaca-title"><div class="ln" id="bulmaca-t0" style="font-size:84px">HANGİ HAMLE</div><div class="ln g" id="bulmaca-t1" style="font-size:84px">VEZİRİ KAZANIR?</div></div><div class="clip sb" id="bulmaca-s0" data-start="2.3" data-duration="4.5" data-track-index="2"><div id="bulmaca-s0i" class="in"><p class="q">Sıra beyazda. A mı, B mi, C mi?<br><span class="g">Yoruma yaz.</span></p></div></div></div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#bulmaca-t0',{opacity:0,y:46,rotationX:-60,transformPerspective:900},{opacity:1,y:0,rotationX:0,duration:.45,ease:'back.out(1.5)'},0.2);
+tl.fromTo('#bulmaca-t1',{opacity:0,y:46,rotationX:-60,transformPerspective:900},{opacity:1,y:0,rotationX:0,duration:.45,ease:'back.out(1.5)'},0.4);
+tl.fromTo('#bulmaca-s0i',{opacity:0,y:18},{opacity:1,y:0,duration:.22,ease:'power3.out'},2.3);
+tl.set({},{},6.8);
+window.__timelines["bulmaca"]=tl;
+</script>
+</template>

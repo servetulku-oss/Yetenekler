@@ -1,22 +1,21 @@
 # Taşlar Konuşuyor, 1. bölüm: At
 
-Dikey Reels, 1080x1920, 30 fps, 37,5 saniye. Durum: önizleme kareleri hazır, tam video için onay bekleniyor.
+Dikey Reels, 1080x1920, 30 fps, 33,6 saniye. Seslendirme ve kapanış kartı yok. Konuşmalar altyazı olarak ekranda, ses olarak yalnızca efekt var.
 
 ## Fikir
 
 Taşların kendisi konuşuyor. Piyon, yeni başlayanın sorusunu ve yanılgısını dile getirir. At cevap verir. Her bölüm tek taşı, tek yanılgıyı ve tek bulmacayı işler.
 
-## Sahne ve seslendirme tablosu
+## Sahne tablosu
 
-| Süre | Ekran yazısı | Görüntü | Ses |
-| --- | --- | --- | --- |
-| 0,0-4,0 | ÖNÜ KAPALI. NASIL ÇIKACAK? | At g1'de, önünde piyon duvarı | PİYON: Yolunu kapattık. Buradan çıkamazsın. AT: Emin misin? |
-| 4,0-8,0 | DUVAR ONA ENGEL DEĞİL. | At g1'den f3'e piyonların üstünden atlar | AT: Dolaşmam. Üstünden geçerim. |
-| 8,0-14,0 | 2 KARE DÜZ, 1 KARE YANA. | g1, g2, g3, f3 sırayla yanar, altın L çizilir | AT: Önce iki, sonra bir. Yolum hep L harfi. PİYON: Yani iki düz, bir yana. |
-| 14,0-20,0 | MERKEZDE 8 KARE, KÖŞEDE 2. | d4'teki atın 8, h1'deki atın 2 karesi yanar | AT: Merkezde sekiz kareye giderim, köşede sadece ikiye. Beni köşeye koyma, orada sıkılırım. |
-| 20,0-26,0 | ATLADIĞINI DEĞİL, KONDUĞUNU ALIR. | At d3'ten e5'e gider. d4'teki piyon yerinde kalır, e5'teki fil alınır | PİYON: Üstümden geçti, bana dokunmadı bile! AT: Ben sadece konduğum karedeki rakibi alırım. |
-| 26,0-33,0 | HANGİ HAMLE VEZİRİ KAZANIR? | Tam tahta, üç işaretli kare | AT: Sıra sende. Hangi hamle veziri kazanır? A mı, B mi, C mi? Yoruma yaz. |
-| 33,0-37,5 | ATAŞEHİR SATRANÇ KULÜBÜ. Düşünen Zihinler Yetiştirir. | Tek at, kulüp kartı | ANLATICI: Cevap bir sonraki bölümde. Ataşehir Satranç Kulübü. |
+| Süre | Ekran yazısı | Görüntü | Altyazı | Efekt |
+| --- | --- | --- | --- | --- |
+| 0,0-4,2 | ÖNÜ KAPALI. NASIL ÇIKACAK? | Üç piyon tek tek inip atın önünü kapatır | PİYON: Yolunu kapattık. Buradan çıkamazsın. AT: Emin misin? | Üç taş vuruşu, sonuncusu en ağır |
+| 4,2-8,2 | DUVAR ONA ENGEL DEĞİL. | At g1'den f3'e ağır çekimde atlar | AT: Dolaşmam. Üstünden geçerim. | Yükseliş, rüzgâr, sert iniş |
+| 8,2-14,2 | 2 KARE DÜZ, 1 KARE YANA. | g1, g2, g3, f3 sırayla yanar, altın L çizilir, at atlar | AT: Önce iki, sonra bir. Yolum hep L harfi. PİYON: Yani iki düz, bir yana. | Her karede tiz bir damla, inişte vuruş |
+| 14,2-20,2 | MERKEZDE 8 KARE, KÖŞEDE 2. | d4'teki atın 8, h1'deki atın 2 karesi yanar | AT: Merkezde önüm açık. AT: Beni köşeye koyma. Orada sıkılırım. | Yükselen 8 pop, köşede pes 2 pop |
+| 20,2-26,8 | ATLADIĞINI DEĞİL, KONDUĞUNU ALIR. | At d3'ten e5'e gider. Piyon yerinde kalır, fil devrilir | PİYON: Üstümden geçti, bana dokunmadı bile! AT: Ben sadece konduğum kareye bakarım. | Rüzgâr, çarpma, devrilme |
+| 26,8-33,6 | HANGİ HAMLE VEZİRİ KAZANIR? | Tam tahta, üç işaretli kare | Sıra beyazda. A mı, B mi, C mi? Yoruma yaz. | A, B, C pop, ardından satranç saati |
 
 ## Bulmaca
 
@@ -40,10 +39,15 @@ Doğru cevap **B (Ae7+)**. At aynı anda şaha ve vezire saldırır, sonraki ham
 | 5 | Piyon | Önündeki taşı alır |
 | 6 | Şah | Şah alınınca oyun biter (şah, mat, pat) |
 
-## Paylaşım açıklamasına eklenecek kredi
+## Paylaşım açıklaması
 
-3D taşlar: "A Beautiful Game", MaterialX Project / ASWF, glTF dönüşümü Ed Mackey, CC BY 4.0.
+> Piyonlar atın önünü kapattı. Sence çıkabilir mi?
+> Sondaki bulmacanın cevabını yoruma yaz: A mı, B mi, C mi?
+>
+> 3D taşlar: "A Beautiful Game", MaterialX Project / ASWF, glTF dönüşümü Ed Mackey, CC BY 4.0
 
-## Kareleri yeniden üretmek
+Taş modelinin kredisi zorunlu. Efekt kayıtları CC0 olarak listelenen Freesound ve Kenney sesleri, kredi gerektirmiyor.
 
-`kaynak/` klasöründe `npm i three@0.160 @fontsource/montserrat @fontsource/patrick-hand` çalıştırın. Montserrat ve Patrick Hand `latin` ve `latin-ext` woff2 dosyalarını `fonts/` altına koyun. KhronosGroup/glTF-Sample-Assets deposundaki `Models/ABeautifulGame/glTF` klasörünü `model/` adıyla ekleyin. Sonra: `mkdir -p out && node kare_al.cjs a_kulup_3d.html 1,2,3,4,5,6,7 out/a`.
+## Videoyu yeniden üretmek
+
+`video/` bir HyperFrames projesi. `video/kur.sh` eksik parçaları indirir, `sahneleri_uret.py` yazı ve süreleri dosyalara döker, `lib/stage3d.js` 3D sahneyi çizer, `efekt.py` ses miksini kurar. `kaynak/` klasöründe ilk önizleme karelerinin kodu ve bulmacanın motor denetimi durur.
