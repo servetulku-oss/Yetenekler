@@ -1,0 +1,20 @@
+<template>
+<style>
+#root{position:absolute;inset:0;font-family:Montserrat;color:#fff}
+.ttl{position:absolute;left:64px;right:64px;top:196px;text-align:center;font-weight:800;line-height:1.06;letter-spacing:-.01em}
+.ln{color:#103a2b;text-shadow:0 2px 0 #fff,0 0 26px rgba(255,255,255,.85),0 0 10px rgba(255,255,255,.7)}
+.ln.g{color:#e07b00;text-shadow:0 2px 0 #fff3cf,0 0 26px rgba(255,255,255,.85),0 0 10px rgba(255,255,255,.7)}
+.sb{position:absolute;left:60px;right:60px;top:440px;text-align:center}
+.sb .in{display:inline-block;background:#fffaf0;border-radius:26px;padding:20px 38px 22px;box-shadow:0 10px 30px rgba(20,50,30,.28)}
+.sb p{margin:0;font-weight:800;font-size:48px;line-height:1.2;color:#103a2b}.sb .g{color:#e07b00}
+</style>
+<div id="root" data-composition-id="atlar" data-width="1080" data-height="1920"><div class="ttl" id="atlar-title"><div class="ln" id="atlar-t0" style="font-size:88px">ETRAFI KAPALI MI?</div><div class="ln g" id="atlar-t1" style="font-size:88px">ÜSTÜNDEN ATLAR.</div></div></div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#atlar-t0',{opacity:0,y:46,rotationX:-60,transformPerspective:900},{opacity:1,y:0,rotationX:0,duration:.45,ease:'back.out(1.5)'},0.1);
+tl.fromTo('#atlar-t1',{opacity:0,y:46,rotationX:-60,transformPerspective:900},{opacity:1,y:0,rotationX:0,duration:.45,ease:'back.out(1.5)'},1.4);
+tl.to('#atlar-title',{opacity:0,duration:.2,ease:'power1.in'},3.98);
+tl.set({},{},4.2);
+window.__timelines["atlar"]=tl;
+</script>
+</template>
