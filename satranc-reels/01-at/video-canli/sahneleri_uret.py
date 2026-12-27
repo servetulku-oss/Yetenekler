@@ -4,7 +4,7 @@ CUT=[0,3.2,9.2,13.4,17.6,22.4]
 G=lambda x:f'<span class="g">{x}</span>'
 SC=[
  ('soru',[('TAŞLARIN HAREKETİ',60,0,.0),('AT',190,1,.42),('NASIL GİDER?',98,0,.85)],[]),
- ('l-yolu',[('2 KARE DÜZ,',104,0,.6),('1 KARE YANA.',104,1,2.2)],[(None,'Yolu hep '+G('L harfi')+' gibidir.',3.3,5.8)]),
+ ('l-yolu',[('2 KARE DÜZ,',104,0,.6),('1 KARE YANA.',104,1,2.2)],[(None,'Yolu hep '+G('L harfi')+' gibidir.',4.3,5.8)]),
  ('her-yone',[('HER YÖNE',104,0,.1),('L ÇİZER.',104,1,.3)],[(None,'İleri, geri, sağa, sola.',.5,4.0)]),
  ('atlar',[('ETRAFI KAPALI MI?',88,0,.1),('ÜSTÜNDEN ATLAR.',88,1,1.4)],[]),
  ('sekiz',[('ORTADA',92,0,.15),('8 KAREYE GİDER.',92,1,.6)],[]),
