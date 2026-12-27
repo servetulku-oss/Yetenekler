@@ -1,0 +1,7 @@
+node_modules/
+assets/
+renders/
+.hyperframes/
+lib/jsm/
+lib/three.module.js
+lib/gsap.min.js

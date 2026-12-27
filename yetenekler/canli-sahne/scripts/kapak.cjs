@@ -1,0 +1,13 @@
+// node kapak.cjs <proje> <çıktı.png>: bolum.js içindeki kapak() karesini başlıkla birlikte çizer. Başlık 3:4 profil kırpmasına sığar.
+const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
+const P = path.resolve(process.argv[2]), [ust, alt] = JSON.parse(fs.readFileSync(P + '/bolum.json')).kapak, MT = { '.js': 'text/javascript', '.html': 'text/html' };
+const html = `<!doctype html><html lang="tr"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/jsm/"}}</script>
+<style>@font-face{font-family:M;font-weight:800;src:url(assets/fonts/montserrat-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+0131}@font-face{font-family:M;font-weight:800;src:url(assets/fonts/montserrat-latin-ext-800-normal.woff2);unicode-range:U+0100-0130,U+0132-02BA}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;position:relative}#gl{filter:saturate(1.22);display:block}.v{position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.28) 0,rgba(255,255,255,0) 24%,rgba(12,44,30,0) 74%,rgba(12,44,30,.22) 100%)}
+.t{position:absolute;top:300px;left:40px;right:40px;text-align:center;font:800 86px/1.1 M;color:#103a2b;text-shadow:0 2px 0 #fff,0 0 26px rgba(255,255,255,.85),0 0 10px rgba(255,255,255,.7)}.t b{display:block;font-size:${alt.length > 4 ? 190 : 250}px;line-height:1;color:#c44d00${/[İÖÜĞ]/.test(alt) ? ';padding-top:.13em' : ''}}</style>
+<body><canvas id="gl"></canvas><div class="v"></div><div class="t">${ust}<b>${alt}</b></div><script type="module">window.__kapak=1;window.__stageReady=()=>window.__ok=1;window.__stageFail=e=>window.__ok='HATA '+e;await import('./lib/stage3d.js')</script></html>`;
+(async () => {
+  const s = http.createServer((q, r) => { const u = q.url.split('?')[0]; if (u === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end(html); } const f = path.join(P, path.normalize(u)); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': MT[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(0, '127.0.0.1');
+  await new Promise(k => s.on('listening', k)); const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }), p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  await p.goto(`http://127.0.0.1:${s.address().port}/`); await p.waitForFunction('window.__ok', null, { timeout: 90000 }); await p.evaluate('document.fonts.ready'); const ok = await p.evaluate('window.__ok'); await p.screenshot({ path: process.argv[3] }); await b.close(); s.close(); console.log(ok === 1 ? process.argv[3] : ok); process.exit(ok === 1 ? 0 : 1);
+})();

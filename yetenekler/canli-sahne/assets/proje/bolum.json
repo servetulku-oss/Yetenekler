@@ -1,0 +1,126 @@
+{
+ "ad": "at",
+ "baslik": "Taşların Hareketi: At",
+ "kapak": [
+  "TAŞLARIN HAREKETİ",
+  "AT"
+ ],
+ "kesme": [
+  0,
+  3.2,
+  9.2,
+  13.4,
+  17.6,
+  22.4
+ ],
+ "sahneler": [
+  {
+   "id": "soru",
+   "baslik": [
+    [
+     "TAŞLARIN HAREKETİ",
+     60,
+     0,
+     0
+    ],
+    [
+     "AT",
+     190,
+     1,
+     0.42
+    ],
+    [
+     "NASIL GİDER?",
+     98,
+     0,
+     0.85
+    ]
+   ],
+   "kutu": []
+  },
+  {
+   "id": "l-yolu",
+   "baslik": [
+    [
+     "2 KARE DÜZ,",
+     104,
+     0,
+     0.6
+    ],
+    [
+     "1 KARE YANA.",
+     104,
+     1,
+     2.2
+    ]
+   ],
+   "kutu": [
+    [
+     "Yolu hep *L harfi* gibidir.",
+     4.3,
+     5.8
+    ]
+   ]
+  },
+  {
+   "id": "her-yone",
+   "baslik": [
+    [
+     "HER YÖNE",
+     104,
+     0,
+     0.1
+    ],
+    [
+     "L ÇİZER.",
+     104,
+     1,
+     0.3
+    ]
+   ],
+   "kutu": [
+    [
+     "İleri, geri, sağa, sola.",
+     0.5,
+     4.0
+    ]
+   ]
+  },
+  {
+   "id": "atlar",
+   "baslik": [
+    [
+     "ETRAFI KAPALI MI?",
+     88,
+     0,
+     0.1
+    ],
+    [
+     "ÜSTÜNDEN ATLAR.",
+     88,
+     1,
+     1.4
+    ]
+   ],
+   "kutu": []
+  },
+  {
+   "id": "sekiz",
+   "baslik": [
+    [
+     "ORTADA",
+     92,
+     0,
+     0.15
+    ],
+    [
+     "8 KAREYE GİDER.",
+     92,
+     1,
+     0.6
+    ]
+   ],
+   "kutu": []
+  }
+ ]
+}
