@@ -1,0 +1,32 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(fonts/patrick-hand-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:P;src:url(fonts/patrick-hand-latin-ext-400-normal.woff2);unicode-range:U+0100-0130,U+0132-02BA}
+*{margin:0}body{width:1080px;height:1920px;background:#101211;overflow:hidden;position:relative}svg{position:absolute;inset:0;font-family:P}
+</style><body><svg id="v" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><script>
+const n=+new URLSearchParams(location.search).get('n'),G='#D9B64A',W='#F1EDE2';let a=11;const R=()=>{a=a*16807%2147483647;return a/2147483647-.5};
+const ln=(x,y,X,Y,c=W,w=5)=>[0,1].map(()=>`<path d="M${x+R()*5} ${y+R()*5}Q${(x+X)/2+R()*9} ${(y+Y)/2+R()*9} ${X+R()*5} ${Y+R()*5}" stroke="${c}" stroke-width="${w*.7}" fill="none" stroke-linecap="round" opacity=".85"/>`).join('');
+const hatch=(x,y,s,c=W,o=.32)=>{let r='';for(let i=1;i<9;i++){const k=i*s/9*2;const x1=Math.min(k,s),y1=Math.max(0,k-s);if(k<2*s)r+=`<path d="M${x+x1} ${y+y1}L${x+y1} ${y+x1}" stroke="${c}" stroke-width="3" opacity="${o}"/>`}return r};
+const T=(x,y,t,z,c=W,m='middle')=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}" text-anchor="${m}">${t}</text>`;
+const pc=(d,x,y,k,c=W)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="${d}" fill="#101211" stroke="${c}" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></g>`;
+const PAWN='M-26 0H26L20 -12Q8 -22 9 -42H15V-49H8Q18 -56 18 -68A18 18 0 1 0 -18 -68Q-18 -56 -8 -49H-15V-42H-9Q-8 -22 -20 -12Z';
+const KN='M-32 0H32L28 -13Q30 -50 16 -78Q6 -96 -8 -101L-10 -113L-19 -100Q-31 -92 -34 -76L-46 -58Q-49 -48 -40 -45L-31 -47Q-20 -52 -10 -51Q-14 -34 -24 -24Q-29 -18 -28 -13ZM-20 -80L-16 -80M8 -84Q18 -60 18 -36';
+const man=(x,y,c,arm,hair)=>`<circle cx="${x}" cy="${y-150}" r="30" fill="#101211" stroke="${W}" stroke-width="5"/>${hair}`+ln(x,y-120,x,y-55,c,9)+ln(x,y-55,x-20,y,W)+ln(x,y-55,x+20,y,W)+arm+`<circle cx="${x-10}" cy="${y-152}" r="3.5" fill="${W}"/><circle cx="${x+10}" cy="${y-152}" r="3.5" fill="${W}"/><path d="M${x-9} ${y-138}q9 7 18 0" stroke="${W}" stroke-width="3" fill="none"/>`;
+const board=(x,y,s,nx,ny,f0,r0)=>{let r='';for(let i=0;i<=nx;i++)r+=ln(x+i*s,y,x+i*s,y+ny*s);for(let j=0;j<=ny;j++)r+=ln(x,y+j*s,x+nx*s,y+j*s);for(let i=0;i<nx;i++)for(let j=0;j<ny;j++)if((f0+i+r0+(ny-1-j))%2===0)r+=hatch(x+i*s,y+j*s,s);return r};
+let o='';
+const bub=(x,y,w,h,t,c,tx)=>`<path d="M${x-w} ${y}Q${x-w} ${y-h} ${x} ${y-h}T${x+w} ${y}Q${x+w} ${y+h} ${x+w*.2} ${y+h}L${tx} ${y+h+48}L${x-w*.1} ${y+h}Q${x-w} ${y+h} ${x-w} ${y}Z" fill="#101211" stroke="${c}" stroke-width="4.5"/>`+T(x,y+15,t,46,c);
+if(n===1){o+=T(540,290,'Önü kapalı.',112)+T(540,410,'Nasıl çıkacak?',112,G);
+ const s=170,x=70,y=560;o+=board(x,y,s,4,2,4,0);// e1..h2
+ [0,1,2,3].forEach(i=>o+=pc(PAWN,x+s*i+s/2,y+s-22,1.35));o+=pc(KN,x+s*2.5,y+2*s-20,1.2,G);
+ o+=ln(40,1140,1040,1140);o+=man(900,1138,G,ln(900,1040,840,985,W)+ln(900,1040,955,1075,W),`<path d="M870 988q6 -40 34 -36t28 34" stroke="${G}" stroke-width="7" fill="none"/>`);
+ o+=bub(885,800,160,62,'Çıkamaz ki!',W,895);
+ o+=T(540,1235,'Piyonlar yolunu kapattı.',62)+T(540,1310,'Bu taş nasıl hareket edecek?',62)}
+if(n===2){o+=T(540,290,'2 kare düz,',112)+T(540,410,'1 kare yana.',112,G);
+ const s=165,x=70,y=470;o+=board(x,y,s,4,4,4,0);const c=(f,r)=>[x+s*(f+.5),y+s*(4-r-.5)];
+ [[2,0],[2,1],[2,2],[1,2]].forEach(([f,r])=>{const[p,q]=c(f,r);o+=hatch(p-s/2,q-s/2,s,G,.75)});
+ [0,1,2,3].forEach(i=>{const[p,q]=c(i,1);o+=pc(PAWN,p,q+48,1.15)});
+ const A=c(2,0),B=c(2,2),C=c(1,2);o+=ln(A[0]+42,A[1],B[0]+42,B[1],G,13)+ln(B[0]+42,B[1],C[0]+55,C[1],G,13);o+=pc(KN,C[0]-8,C[1]+58,1.12,G);
+ o+=ln(40,1140,1040,1140);o+=man(900,1138,G,ln(900,1040,835,1000,W)+ln(900,1040,955,985,W),`<path d="M870 988q6 -40 34 -36t28 34" stroke="${G}" stroke-width="7" fill="none"/>`);
+ o+=bub(890,800,150,62,'L harfi!',G,900);
+ o+=T(540,1235,'Önce iki, sonra bir. Hep L çizer.',62)+T(540,1310,'Aradaki piyona da takılmaz.',62)}
+v.innerHTML=o;document.fonts.load('40px P','ŞĞİığşa').then(()=>document.fonts.ready).then(()=>window.__ok=1);
+</script></body></html>
