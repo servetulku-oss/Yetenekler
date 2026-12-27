@@ -41,8 +41,20 @@ Doğru cevap **B (Ae7+)**. At aynı anda şaha ve vezire saldırır, sonraki ham
 
 ## Paylaşım açıklaması
 
-> Piyonlar atın önünü kapattı. Sence çıkabilir mi?
-> Sondaki bulmacanın cevabını yoruma yaz: A mı, B mi, C mi?
+> Taşların Hareketi: At ♞
+>
+> Önü piyonlarla kapalı. Peki at nasıl çıkıyor?
+>
+> İki kare düz gider, bir kare yana döner. Aradaki taşların üstünden atlar ve yalnızca konduğu karedeki rakip taşı alır.
+>
+> Şimdi sıra sende. Videonun sonundaki konumda hangi hamle veziri kazanır: A mı, B mi, C mi? Cevabını yoruma yaz.
+>
+> Satranca yeni başlayan birine gönder, bakalım o bulabilecek mi?
+>
+> Ataşehir Satranç Kulübü
+> Düşünen Zihinler Yetiştirir.
+>
+> #satranç #satrançöğreniyorum #satrançkulübü #ataşehir
 >
 > 3D taşlar: "A Beautiful Game", MaterialX Project / ASWF, glTF dönüşümü Ed Mackey, CC BY 4.0
 
