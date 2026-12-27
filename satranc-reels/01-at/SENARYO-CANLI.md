@@ -14,18 +14,18 @@ Dikey Reels, 1080x1920, 30 fps, 22,4 saniye. Yalnızca atın hareketini anlatır
 
 ## Paylaşım açıklaması
 
-> Taşların Hareketi: At ♞
+> Satrançta diğer taşların üstünden atlayabilen tek taş: At ♞
 >
-> İki kare düz, bir kare yana. Atın yolu hep L harfi gibidir ve aradaki taşların üstünden atlayabilen tek taş odur.
+> Hareketi çok kolay: 2 kare düz, 1 kare yana. Yolu hep L harfi gibidir.
 >
-> Tahtanın ortasındaki at 8 kareye gidebilir. Peki köşedeki at kaç kareye gidebilir? Cevabını yoruma yaz.
+> Tahtanın ortasındaki at 8 kareye gidebilir. Peki köşedeki at kaç kareye gidebilir? Cevabını yoruma yaz 👇
 >
-> Satranca yeni başlayan birine gönder.
+> Satranca yeni başlayan bir arkadaşına gönder, sonra tekrar bakmak için kaydet.
 >
 > Ataşehir Satranç Kulübü
 > Düşünen Zihinler Yetiştirir.
 >
-> #satranç #satrançöğreniyorum #satrançkulübü #ataşehir
+> #satranç #satrançöğreniyorum #satrançdersi #satrançkulübü #ataşehir
 >
 > 3D taşlar: "A Beautiful Game", MaterialX Project / ASWF, glTF dönüşümü Ed Mackey, CC BY 4.0
 
