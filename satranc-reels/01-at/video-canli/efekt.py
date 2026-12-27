@@ -30,7 +30,7 @@ tik(3, 1.16, 1.5, -10, .25, 'hedef kare yanar'); c(3, 3.0, 'kit/riser.ogg', -16,
 for i in range(8): tik(4, .76 + i * .17, GAM[i], -7, [.15, .3, .3, .15, -.15, -.3, -.3, -.15][i], f'{i + 1}. kare')
 c(4, 2.35, 'ding/fs-349504-triangle-open-04.ogg', -17, 1., 0, 2.2, note='kapanış tınısı')
 AYAR = {'impact': -3, 'whoosh': -10, 'transition': -8, 'kit': -12, 'pop': -2, 'ding': 4}
-Q = [(t, f, db + AYAR[f.split('/')[0]], r, p, k, n) for t, f, db, r, p, k, n in Q]
+Q = [(t - (.03 if f.startswith('impact/') else 0), f, db + AYAR[f.split('/')[0]], r, p, k, n) for t, f, db, r, p, k, n in Q]
 def load(f):
     a, sr = sf.read(LIB + f, always_2d=True); a = a.mean(1); a = a / np.abs(a).max()
     return resample_poly(a, SR, sr) if sr != SR else a
